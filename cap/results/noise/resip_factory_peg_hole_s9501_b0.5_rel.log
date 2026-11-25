@@ -1,0 +1,26 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/results/peg/bank/factory_peg_hole_s9501.npz
+<deps>/.venv/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+Total parameters: 0.16M
+actor_mean: 0.08M parameters
+critic: 0.08M parameters
+Total parameters: 9.14M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 8.98M parameters
+residual_policy: 0.16M parameters
+  step 100/200 success 103/128
+  step 200/200 success 104/128
+RESULT factory_peg_hole fph_low_actor_chkpt.pt success 104/128 = 0.812  143s

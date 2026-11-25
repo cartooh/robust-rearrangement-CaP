@@ -1,0 +1,4 @@
+*.npz
+*.out
+*.lock
+!bank/*.npz

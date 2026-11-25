@@ -1,0 +1,26 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/banks/heldout/lamp_heldout_s9201.npz
+  step 100/1000  pairs>=1: 0  success: 0/128
+  step 200/1000  pairs>=1: 0  success: 0/128
+  step 300/1000  pairs>=1: 0  success: 0/128
+  step 400/1000  pairs>=1: 15  success: 0/128
+  step 500/1000  pairs>=1: 107  success: 2/128
+  step 600/1000  pairs>=1: 125  success: 24/128
+  step 700/1000  pairs>=1: 126  success: 104/128
+  step 800/1000  pairs>=1: 126  success: 118/128
+  step 900/1000  pairs>=1: 126  success: 118/128
+  step 1000/1000  pairs>=1: 126  success: 118/128
+round 0: success 118/128  errors 0  steps 1000  323s
+RESULT lamp lamp_v1 success 118/128 = 0.922
+final stage (success, failure): {"done": [118, 8], "hood_release": [0, 1], "hood_approach": [0, 1]}

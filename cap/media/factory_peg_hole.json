@@ -1,0 +1,18 @@
+{"title": {"ja": "factory_peg_hole: ペグを穴に挿入する (同じ初期配置で 3 つの方策)", "en": "factory_peg_hole: peg insertion (three policies from the same initial scene)"},
+ "fps": 10, "speed": 1, "hold_end": 70, "crop": [110, 290, 160, 480],
+ "panels": [
+  {"frames": "cap/results/examples/frames/peg_cap.npz", "name": "CaP", "sub": {"ja": "手書きのプログラム factory_peg_hole_v0", "en": "hand-written program factory_peg_hole_v0"}},
+  {"frames": "cap/results/examples/frames/peg_resip.npz", "name": "ResiP", "sub": {"ja": "模倣 + 残差強化学習 (公開の重み)", "en": "imitation + residual RL (public weights)"}},
+  {"frames": "cap/results/examples/frames/peg_bc.npz", "name": "BC", "sub": {"ja": "模倣のみ (公開の重み、残差なし)", "en": "imitation only (public weights, no residual)"}}],
+ "stage_names": {"approach": {"ja": "ペグの上へ移動", "en": "approach"}, "descend": {"ja": "下降", "en": "descend"}, "grasp": {"ja": "つかむ", "en": "grasp"},
+  "lift": {"ja": "持ち上げる", "en": "lift"}, "transport": {"ja": "穴の上へ運ぶ", "en": "transport"}, "align": {"ja": "穴に位置と向きを合わせる", "en": "align with the hole"},
+  "insert": {"ja": "挿入", "en": "insert"}, "release": {"ja": "離す", "en": "release"}, "done": {"ja": "完了", "en": "done"}},
+ "comments": [
+  {"t0": 0, "t1": 40, "text": {"ja": "3 つとも同じ初期配置から始めます。ペグは穴の板から約 11 cm 離れ、向きは 22° ずれています。\n各パネルの下の数値は、穴に対するペグの位置と向きです (高さ 0 mm で挿入完了)。", "en": "All three start from the same scene: the peg is about 11 cm from the hole plate and rotated by 22 degrees.\nThe numbers under each panel are the peg pose relative to the hole (height 0 mm = inserted)."}},
+  {"t0": 40, "t1": 78, "text": {"ja": "CaP は穴の真上で止まり、横ずれと向きを合わせてから下ろします (挿入完了 7.4 秒)。\nResiP は運びながら合わせ、傾いたまま差し込んで 5.1 秒で終えます。", "en": "CaP stops above the hole, removes the lateral and yaw error, then lowers the peg (inserted at 7.4 s).\nResiP aligns while moving and slides the peg in at a tilt, finishing at 5.1 s."}},
+  {"t0": 78, "t1": 150, "text": {"ja": "BC は穴から約 2 cm 横にペグを下ろし、板の上に押し付けたままになります。\nペグは 14° ほど傾き、向きも 30° 以上ずれています。", "en": "BC lowers the peg about 2 cm beside the hole and keeps pressing it onto the plate.\nThe peg is tilted by about 14 degrees and its yaw is off by more than 30 degrees."}},
+  {"t0": 150, "t1": 200, "text": {"ja": "BC はペグを傾けたまま持ち上げ、そのまま時間切れ (20 秒) になります。", "en": "BC lifts the tilted peg again and runs into the time limit (20 s)."}}],
+ "end_card": [
+  {"ja": "この配置 (シーン束 factory_peg_hole_s9501 の 0 番): CaP 成功、ResiP 成功、BC 失敗。", "en": "This scene (row 0 of bank factory_peg_hole_s9501): CaP success, ResiP success, BC failure."},
+  {"ja": "512 シーン全体の成功数: CaP 512、ResiP 511、BC 4。", "en": "Successes over all 512 scenes: CaP 512, ResiP 511, BC 4."},
+  {"ja": "映像は、記録した全ステップの状態から描き直したものです (cap/render.py)。", "en": "The frames are re-rendered from the recorded simulator states (cap/render.py)."}]}

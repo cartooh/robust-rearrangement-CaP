@@ -1,0 +1,6 @@
+scratch/out/
+__pycache__/
+*.local.sh
+!results/**/*.log
+!media/*.mp4
+media/*_en.mp4

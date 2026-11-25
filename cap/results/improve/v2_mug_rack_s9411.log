@@ -1,0 +1,20 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/results/improve/bank/mug_rack_s9411.npz
+  step 100/400  pairs>=1: 0  success: 0/128
+  step 200/400  pairs>=1: 123  success: 123/128
+  step 300/400  pairs>=1: 124  success: 124/128
+  step 400/400  pairs>=1: 126  success: 126/128
+round 0: success 126/128  errors 0  steps 400  274s
+RESULT mug_rack mug_rack_v2 success 126/128 = 0.984
+final stage (success, failure): {"failed_grasp_width": [0, 1], "abort_part_off_table": [0, 1], "done_hung": [126, 0]}

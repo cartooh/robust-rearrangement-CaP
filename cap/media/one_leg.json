@@ -1,0 +1,18 @@
+{"title": {"ja": "one_leg: 天板に脚を 1 本ねじ込む (同じ初期配置)", "en": "one_leg: screw one leg into the table top (same initial scene)"},
+ "fps": 10, "speed": 2, "hold_end": 70,
+ "panels": [
+  {"frames": "cap/results/examples/frames/one_leg_cap.npz", "name": "CaP", "sub": {"ja": "手書きのプログラム one_leg_v3", "en": "hand-written program one_leg_v3"}},
+  {"frames": "cap/results/examples/frames/one_leg_resip.npz", "name": "ResiP", "sub": {"ja": "模倣 + 残差強化学習 (公開の重み)", "en": "imitation + residual RL (public weights)"}}],
+ "stage_names": {"push_x": {"ja": "天板を押す (x)", "en": "push the top (x)"}, "push_y": {"ja": "天板を押す (y)", "en": "push the top (y)"}, "push_x2": {"ja": "天板を押す (x、2 回目)", "en": "push the top (x again)"},
+  "leg_approach": {"ja": "脚へ移動", "en": "approach the leg"}, "leg_grasp": {"ja": "脚をつかむ", "en": "grasp the leg"}, "leg_lift": {"ja": "持ち上げる", "en": "lift"},
+  "leg_upright": {"ja": "脚を立てる", "en": "turn the leg upright"}, "leg_above_hole": {"ja": "穴の真上へ", "en": "move above the hole"}, "insert": {"ja": "穴に入れる", "en": "insert"},
+  "screw_approach": {"ja": "ねじ込みの準備", "en": "prepare to screw"}, "screw_wind": {"ja": "手首を巻き戻す", "en": "wind the wrist back"}, "screw_grasp": {"ja": "つかみ直す", "en": "regrasp"},
+  "screw_seat": {"ja": "軸を合わせて押し下げる", "en": "centre and press down"}, "screw_turn": {"ja": "回す", "en": "turn"}, "screw_done": {"ja": "ねじ込み完了", "en": "screwed in"}, "finished": {"ja": "完了", "en": "finished"}},
+ "comments": [
+  {"t0": 0, "t1": 124, "text": {"ja": "どちらも同じ初期配置から始めます。まず天板を囲いの角へ押し付けて、位置を決めます。\nCaP は x 方向、y 方向、もう一度 x 方向の 3 回に分けて押します。", "en": "Both start from the same scene. First the table top is pushed into the corner of the fixture to fix its position.\nCaP pushes three times: along x, along y, and along x again."}},
+  {"t0": 124, "t1": 212, "text": {"ja": "脚をつかみ、立ててから穴に入れます。\nCaP は穴の真上で止めてから下ろし、ねじが掛かる手前の位置に脚を置きます。", "en": "The leg is grasped, turned upright and put into the hole.\nCaP stops above the hole, lowers the leg and leaves it resting at the start of the thread."}},
+  {"t0": 212, "t1": 440, "text": {"ja": "ねじ込みは「回す → 離す → 手首を巻き戻す → つかみ直す」の繰り返しです。\nCaP はつかみ直すたびに、脚を穴の軸に戻して押し下げてから回します (この例では 2 回)。\nResiP も、学習した動きで同じようにつかみ直しながら回します。", "en": "Screwing repeats: turn, release, wind the wrist back, regrasp.\nAfter every regrasp CaP moves the leg back onto the hole axis and presses down before turning (twice in this example).\nResiP regrasps and turns in the same way with its learned motion."}}],
+ "end_card": [
+  {"ja": "この配置 (シーン束 one_leg_s9121 の 0 番): どちらも成功 (CaP 38.7 秒、ResiP 41.3 秒)。", "en": "This scene (row 0 of bank one_leg_s9121): both succeed (CaP 38.7 s, ResiP 41.3 s)."},
+  {"ja": "1,024 シーン全体の成功数: CaP 1011 (98.7 %)、ResiP 995 (97.2 %)。", "en": "Successes over all 1,024 scenes: CaP 1011 (98.7 %), ResiP 995 (97.2 %)."},
+  {"ja": "映像は、記録した全ステップの状態から描き直したものです (cap/render.py)。", "en": "The frames are re-rendered from the recorded simulator states (cap/render.py)."}]}

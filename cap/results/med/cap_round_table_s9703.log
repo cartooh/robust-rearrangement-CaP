@@ -1,0 +1,31 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/results/med/bank/round_table_med_s9703.npz
+  step 100/1500  pairs>=1: 0  success: 0/128
+  step 200/1500  pairs>=1: 95  success: 0/128
+  step 300/1500  pairs>=1: 115  success: 0/128
+  step 400/1500  pairs>=1: 117  success: 6/128
+  step 500/1500  pairs>=1: 119  success: 98/128
+  step 600/1500  pairs>=1: 122  success: 115/128
+  step 700/1500  pairs>=1: 122  success: 117/128
+  step 800/1500  pairs>=1: 123  success: 119/128
+  step 900/1500  pairs>=1: 123  success: 121/128
+  step 1000/1500  pairs>=1: 123  success: 122/128
+  step 1100/1500  pairs>=1: 123  success: 122/128
+  step 1200/1500  pairs>=1: 123  success: 122/128
+  step 1300/1500  pairs>=1: 123  success: 122/128
+  step 1400/1500  pairs>=1: 123  success: 122/128
+  step 1500/1500  pairs>=1: 123  success: 122/128
+round 0: success 122/128  errors 0  steps 1500  945s
+RESULT round_table round_table_v1 success 122/128 = 0.953
+final stage (success, failure): {"gave_up_leg": [0, 5], "gave_up": [0, 1], "done": [122, 0]}

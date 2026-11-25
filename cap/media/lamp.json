@@ -1,0 +1,22 @@
+{"title": {"ja": "lamp: 土台に電球をねじ込み、かさを被せる (同じ初期配置)", "en": "lamp: screw the bulb into the base and put the hood on (same initial scene)"},
+ "fps": 10, "speed": 4, "hold_end": 80,
+ "panels": [
+  {"frames": "cap/results/examples/frames/lamp_cap.npz", "name": "CaP", "sub": {"ja": "手書きのプログラム lamp_v1", "en": "hand-written program lamp_v1"}},
+  {"frames": "cap/results/examples/frames/lamp_resip.npz", "name": "ResiP", "sub": {"ja": "模倣 + 残差強化学習 (公開の重み)", "en": "imitation + residual RL (public weights)"}}],
+ "stage_names": {"base_approach": {"ja": "土台へ移動", "en": "approach the base"}, "base_grasp": {"ja": "土台をつかむ", "en": "grasp the base"}, "base_carry": {"ja": "土台を角へ運ぶ", "en": "carry the base to the corner"},
+  "base_brace": {"ja": "土台を角に押し当てる", "en": "brace the base in the corner"}, "bulb_unpin": {"ja": "電球へ移動", "en": "approach the bulb"}, "bulb_grasp": {"ja": "電球をつかむ", "en": "grasp the bulb"},
+  "bulb_lift": {"ja": "電球を持ち上げる", "en": "lift the bulb"}, "bulb_upright": {"ja": "電球を立てる", "en": "turn the bulb upright"}, "bulb_over_socket": {"ja": "受け口の真上へ", "en": "move above the socket"},
+  "bulb_insert": {"ja": "電球を差し込む", "en": "insert the bulb"}, "bulb_release": {"ja": "離す", "en": "release"}, "screw_approach": {"ja": "ねじ込みの準備", "en": "prepare to screw"},
+  "screw_grasp": {"ja": "電球をつかみ直す", "en": "regrasp the bulb"}, "screw_turn": {"ja": "回す", "en": "turn"}, "screw_release": {"ja": "離す", "en": "release"}, "screw_windback": {"ja": "手首を巻き戻す", "en": "wind the wrist back"},
+  "hood_approach": {"ja": "かさへ移動", "en": "approach the hood"}, "hood_grasp": {"ja": "かさをつかむ", "en": "grasp the hood"}, "hood_over_bulb": {"ja": "かさを電球の上へ", "en": "move the hood over the bulb"},
+  "hood_release": {"ja": "かさを離す", "en": "release the hood"}, "done": {"ja": "終了", "en": "done"}},
+ "comments": [
+  {"t0": 0, "t1": 82, "text": {"ja": "どちらも同じ初期配置から始めます。まず土台を囲いの角へ運び、動かないように押し当てます。", "en": "Both start from the same scene. First the base is carried into the corner of the fixture and braced there."}},
+  {"t0": 82, "t1": 244, "text": {"ja": "電球をつかみ、立てて、土台の受け口に差し込みます。\nResiP は差し込みながら回し、25.0 秒で電球の取り付けを終えます。", "en": "The bulb is grasped, turned upright and put into the socket of the base.\nResiP turns it while inserting and has the bulb attached at 25.0 s."}},
+  {"t0": 244, "t1": 352, "text": {"ja": "CaP は電球をつかみ直して回します。この例では、1 回目に回している間に土台が傾きます。", "en": "CaP regrasps the bulb and turns it. In this example the base tilts during the first stroke."}},
+  {"t0": 352, "t1": 578, "text": {"ja": "CaP が指を離すと、土台は電球ごと倒れます (36 秒付近)。続くつかみ直しでも立て直せず、電球は外れます。\nResiP は電球を付け終えたあと、かさの上でしばらく止まっています。", "en": "When CaP lets go, the base falls over together with the bulb (around 36 s). The following regrasps do not restore it and the bulb comes off.\nResiP, with the bulb attached, waits above the hood for a while."}},
+  {"t0": 578, "t1": 1000, "text": {"ja": "CaP はかさを運びますが、電球のない土台には組み付きません。時間切れ (100 秒) で失敗です。\nResiP は 74.2 秒でかさを被せて成功します。", "en": "CaP still carries the hood over, but nothing assembles without the bulb: failure at the time limit (100 s).\nResiP puts the hood on at 74.2 s and succeeds."}}],
+ "end_card": [
+  {"ja": "この配置 (シーン束 lamp_heldout_s9201 の 0 番): CaP 失敗、ResiP 成功。", "en": "This scene (row 0 of bank lamp_heldout_s9201): CaP failure, ResiP success."},
+  {"ja": "この記録の実行 (128 シーン) で CaP が失敗したのはこの 1 件だけです。512 シーン全体の成功数: CaP 509 (99.4 %)、ResiP 504 (98.4 %)。", "en": "This is the only CaP failure in this recorded run of 128 scenes. Successes over all 512 scenes: CaP 509 (99.4 %), ResiP 504 (98.4 %)."},
+  {"ja": "映像は、記録した全ステップの状態から描き直したものです (cap/render.py)。", "en": "The frames are re-rendered from the recorded simulator states (cap/render.py)."}]}

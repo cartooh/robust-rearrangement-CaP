@@ -1,0 +1,21 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/banks/heldout/round_table_heldout_s9302.npz
+  step 100/1500  pairs>=1: 0  success: 0/128
+  step 200/1500  pairs>=1: 121  success: 0/128
+  step 300/1500  pairs>=1: 128  success: 0/128
+  step 400/1500  pairs>=1: 128  success: 0/128
+  step 500/1500  pairs>=1: 128  success: 123/128
+round 0: success 128/128  errors 0  steps 525  339s
+RESULT round_table round_table_v1 success 128/128 = 1.000
+final stage (success, failure): {"done": [126, 0], "base_screw": [2, 0]}

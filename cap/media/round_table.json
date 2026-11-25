@@ -1,0 +1,19 @@
+{"title": {"ja": "round_table: 天板に脚を、脚に台座をねじ込む (同じ初期配置)", "en": "round_table: screw the leg into the top and the base onto the leg (same initial scene)"},
+ "fps": 10, "speed": 6, "hold_end": 80,
+ "panels": [
+  {"frames": "cap/results/examples/frames/rt_cap.npz", "name": "CaP", "sub": {"ja": "手書きのプログラム round_table_v1", "en": "hand-written program round_table_v1"}},
+  {"frames": "cap/results/examples/frames/rt_resip.npz", "name": "ResiP", "sub": {"ja": "模倣 + 残差強化学習 (公開の重み)", "en": "imitation + residual RL (public weights)"}}],
+ "stage_names": {"settle": {"ja": "静止を待つ", "en": "settle"}, "leg_pick": {"ja": "脚をつかむ", "en": "pick the leg"}, "leg_upright": {"ja": "脚を立てる", "en": "turn the leg upright"},
+  "leg_insert": {"ja": "脚を穴に入れる", "en": "insert the leg"}, "leg_release": {"ja": "離す", "en": "release"}, "leg_regrasp": {"ja": "脚をつかみ直す", "en": "regrasp the leg"},
+  "leg_screw": {"ja": "脚を回す", "en": "screw the leg"}, "leg_done": {"ja": "脚の取り付け完了", "en": "leg attached"}, "base_pick": {"ja": "台座をつかむ", "en": "pick the base"},
+  "base_align": {"ja": "台座を脚の軸に合わせる", "en": "align the base with the leg"}, "base_insert": {"ja": "台座を載せる", "en": "put the base on"}, "base_screw": {"ja": "台座を回す", "en": "screw the base"},
+  "base_done": {"ja": "台座の取り付け完了", "en": "base attached"}, "done": {"ja": "完了", "en": "done"}},
+ "comments": [
+  {"t0": 0, "t1": 160, "text": {"ja": "どちらも同じ初期配置から始めます。まず、丸い天板の中央の穴に脚をねじ込みます。\n脚をつかんで立て、穴に入れて回します (CaP 15.4 秒、ResiP 14.7 秒)。", "en": "Both start from the same scene. First the leg is screwed into the hole at the centre of the round top:\ngrasp, turn upright, insert, turn (CaP 15.4 s, ResiP 14.7 s)."}},
+  {"t0": 160, "t1": 480, "text": {"ja": "次に、十字形の台座を脚の先にねじ込みます。\nCaP は台座を脚の軸に合わせて載せ (横ずれ 0.2 mm)、回して 45.7 秒で成功します。", "en": "Next the cross-shaped base is screwed onto the end of the leg.\nCaP puts the base on aligned with the leg axis (lateral error 0.2 mm), turns it and succeeds at 45.7 s."}},
+  {"t0": 480, "t1": 720, "text": {"ja": "ResiP も台座を脚の上に載せますが、台座は傾いて掛かり (横ずれ約 3 mm)、ねじ込みが 8 mm ほど残った高さで止まります。", "en": "ResiP also puts the base on the leg, but it catches at a tilt (about 3 mm off the axis) and stops about 8 mm short of the screwed-in height."}},
+  {"t0": 720, "t1": 1500, "text": {"ja": "ResiP はその後、指を開いたままほとんど動きません。台座は傾いて載ったままで、時間切れ (150 秒) になります。", "en": "After that ResiP hardly moves, with the gripper open. The base stays tilted on the leg until the time limit (150 s)."}}],
+ "end_card": [
+  {"ja": "この配置 (シーン束 round_table_heldout_s9301 の 0 番): CaP 成功、ResiP 失敗。", "en": "This scene (row 0 of bank round_table_heldout_s9301): CaP success, ResiP failure."},
+  {"ja": "512 シーン全体の成功数: CaP 511 (99.8 %)、ResiP 492 (96.1 %)。", "en": "Successes over all 512 scenes: CaP 511 (99.8 %), ResiP 492 (96.1 %)."},
+  {"ja": "映像は、記録した全ステップの状態から描き直したものです (cap/render.py)。", "en": "The frames are re-rendered from the recorded simulator states (cap/render.py)."}]}

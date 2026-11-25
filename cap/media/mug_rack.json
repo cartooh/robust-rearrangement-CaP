@@ -1,0 +1,17 @@
+{"title": {"ja": "mug_rack: マグカップをラックに掛ける (同じ初期配置)", "en": "mug_rack: hang the mug on the rack (same initial scene)"},
+ "fps": 10, "speed": 1, "hold_end": 70,
+ "panels": [
+  {"frames": "cap/results/examples/frames/mug_cap.npz", "name": "CaP", "sub": {"ja": "手書きのプログラム mug_rack_v2", "en": "hand-written program mug_rack_v2"}},
+  {"frames": "cap/results/examples/frames/mug_resip.npz", "name": "ResiP", "sub": {"ja": "模倣 + 残差強化学習 (公開の重み)", "en": "imitation + residual RL (public weights)"}}],
+ "stage_names": {"settle": {"ja": "静止を待つ", "en": "settle"}, "pregrasp": {"ja": "つかむ姿勢を計画して接近", "en": "plan the grasp and approach"}, "grasp": {"ja": "ふちをつかむ", "en": "grasp the rim"},
+  "lift": {"ja": "持ち上げる", "en": "lift"}, "reorient": {"ja": "向きを変える", "en": "reorient"}, "carry": {"ja": "ラックへ運ぶ", "en": "carry to the rack"},
+  "align": {"ja": "取っ手を枝に合わせる", "en": "align the handle with the hook"}, "insert": {"ja": "枝に通す", "en": "slide onto the hook"}, "seat": {"ja": "掛かる位置まで下ろす", "en": "lower until it hangs"},
+  "hold": {"ja": "静止を確認", "en": "hold"}, "release": {"ja": "離す", "en": "release"}},
+ "comments": [
+  {"t0": 0, "t1": 55, "text": {"ja": "どちらも同じ初期配置から始めます。マグカップは立っています。\nCaP は、関節の可動範囲に収まるつかみ方を先に計算してから、ふちをつかみます。", "en": "Both start from the same scene; the mug is standing.\nCaP first computes a grasp that stays inside the joint limits, then takes the mug by the rim."}},
+  {"t0": 55, "t1": 105, "text": {"ja": "ResiP は 1 つの滑らかな動きで運び、8.1 秒で掛け終えます。\nCaP は持ち上げ、向きを変え、ラックの手前まで運びます。", "en": "ResiP carries the mug in one smooth motion and has it on the hook at 8.1 s.\nCaP lifts, reorients and carries the mug to a point in front of the rack."}},
+  {"t0": 105, "t1": 165, "text": {"ja": "CaP は取っ手を枝に合わせ (ずれ 1.2 mm)、枝に通して下ろします。14.4 秒で成功です。", "en": "CaP aligns the handle with the hook (error 1.2 mm), slides it on and lowers it: success at 14.4 s."}}],
+ "end_card": [
+  {"ja": "この配置 (シーン束 mug_rack_s9411 の 0 番): どちらも成功。ResiP のほうが速く終えます。", "en": "This scene (row 0 of bank mug_rack_s9411): both succeed; ResiP is faster."},
+  {"ja": "1,024 シーン全体の成功数: CaP 999 (97.6 %)、ResiP 879 (85.8 %)。", "en": "Successes over all 1,024 scenes: CaP 999 (97.6 %), ResiP 879 (85.8 %)."},
+  {"ja": "映像は、記録した全ステップの状態から描き直したものです (cap/render.py)。", "en": "The frames are re-rendered from the recorded simulator states (cap/render.py)."}]}

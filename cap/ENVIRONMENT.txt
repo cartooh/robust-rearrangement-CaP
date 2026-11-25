@@ -1,0 +1,23 @@
+recorded: 2026-11-25
+os: Ubuntu 22.04.5 LTS, kernel 6.8.0-138-generic
+gpu: NVIDIA GeForce RTX 3090 Ti, 580.178.04
+python: 3.8.20
+torch: 2.3.0+cu121
+numpy: 1.24.4
+scipy: 1.10.1
+omegaconf: 2.3.0
+gym: 0.22.0
+diffusers: 0.26.3
+isaacgym: 1.0rc4
+repository base (upstream ResiP release): cf80d12d4acae9e4751a49407a96f85f07b342e3
+furniture-bench submodule: 52e7c686a16b10615539ec480694ef95f69dfe43
+public checkpoints (sha256, file under $CAP_CKPT):
+  29ef274d6938ee6f6aa290b9cd7e4d7818a978017e75113268bf542c01ee3d8a  bc/fph_low_actor_chkpt.pt
+  8d66c6ef803efcbcb8a5791b7a52a1e78b187d80edf82f78e6f632237ddd43fb  rppo/fph_low_actor_chkpt.pt
+  021b7b1e66c438da32a7a5098f46cfc0dee44d34eec7067cf54da46cb512cb90  rppo/one_leg_low_actor_chkpt.pt
+  95273f2f8d2713413febf37d058279bfd0234b2028d724dadac39aa1cc583e09  rppo/one_leg_med_actor_chkpt.pt
+  86248bf3b2637c98abdcfcc08de3fe239039c19cb892e0378ddb799c5a1c6135  rppo/round_table_low_actor_chkpt.pt
+  296ce96005532f377c55a6a5ecb10133a8e95770741c8659885ab27a47419931  rppo/round_table_med_actor_chkpt.pt
+  63b0d530f772d6d04e39c75bf1afeeb10dffac81548994468c86a50e78d0b8b1  rppo/lamp_low_actor_chkpt.pt
+  d5d133473d7fdf8d69e7ad785155cfe87268966477817da0617bc129169d509e  rppo/lamp_med_actor_chkpt.pt
+  0bef8a79fcd9bcf5ed84c650ff460cbde09f23f927670a733796bb9c1ffb43ec  rppo/mug_rack_low_actor_chkpt.pt

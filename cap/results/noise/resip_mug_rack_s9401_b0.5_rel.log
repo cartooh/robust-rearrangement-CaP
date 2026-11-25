@@ -1,0 +1,28 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/banks/heldout/mug_rack_heldout_s9401.npz
+<deps>/.venv/lib/python3.8/site-packages/diffusers/utils/outputs.py:63: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  torch.utils._pytree._register_pytree_node(
+Total parameters: 0.16M
+actor_mean: 0.08M parameters
+critic: 0.08M parameters
+Total parameters: 5.56M
+normalizer: 0.00M parameters
+loss_fn: 0.00M parameters
+model: 5.41M parameters
+residual_policy: 0.16M parameters
+  step 100/400 success 69/128
+  step 200/400 success 118/128
+  step 300/400 success 118/128
+  step 400/400 success 118/128
+RESULT mug_rack mug_rack_low_actor_chkpt.pt success 118/128 = 0.922  120s

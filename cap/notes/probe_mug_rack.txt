@@ -1,0 +1,20 @@
+rack pos [ 0.404 -0.171  0.   ] 
+ R cols(x,y,z axes in base):
+ [[-0.072 -0.007  0.997]
+ [ 0.997 -0.002  0.072]
+ [ 0.001  1.     0.007]]
+mug pos [ 0.399  0.173 -0.   ] 
+ R cols(x,y,z axes in base):
+ [[ 0.992 -0.008  0.13 ]
+ [ 0.13   0.021 -0.991]
+ [ 0.005  1.     0.021]]
+ee [ 0.615 -0.001  0.156] 
+ [[ 0.701  0.705  0.108]
+ [ 0.709 -0.705  0.006]
+ [ 0.08   0.073 -0.994]] grip 0.07000000029802322
+obstacle_front_rb_indices [[0.7   0.012 0.015]]
+['_import_obstacle_asset', '_import_obstacle_front_asset', '_import_obstacle_side_asset', 'get_obstacle_pose', 'max_obstacle_offset', 'obstacle_actor_idxs_by_env', 'obstacle_front_asset', 'obstacle_front_pose', 'obstacle_front_rb_indices', 'obstacle_handles', 'obstacle_initial_pos', 'obstacle_left_pose', 'obstacle_right_pose', 'obstacle_side_asset', 'obstacles_idx_list']
+default dof [-0.026  0.376  0.125 -2.138 -0.094  2.496  0.019  0.035  0.035] joints [-0.044  0.379  0.042 -2.062 -0.016  2.548  0.004]
+dof props [( True, -2.897,  2.897, 1, 2.175,  87., 1000., 200.,  0., 0.) ( True, -1.763,  1.763, 1, 2.175,  87., 1000., 200.,  0., 0.) ( True, -2.897,  2.897, 1, 2.175,  87., 1000., 200.,  0., 0.)
+ ( True, -3.072, -0.07 , 1, 2.175,  87., 1000., 200.,  0., 0.) ( True, -2.897,  2.897, 1, 2.61 ,  12., 1000., 200.,  0., 0.) ( True, -0.018,  3.753, 1, 2.61 ,  12., 1000., 200.,  0., 0.)
+ ( True, -2.897,  2.897, 1, 2.61 ,  12., 1000., 200.,  0., 0.) ( True,  0.   ,  0.035, 3, 0.2  , 100.,    0.,   0., 15., 0.) ( True,  0.   ,  0.035, 3, 0.2  , 100.,    0.,   0., 15., 0.)]

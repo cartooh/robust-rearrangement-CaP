@@ -1,0 +1,18 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/results/peg/bank/factory_peg_hole_s9501.npz
+  step 100/200  pairs>=1: 78  success: 78/128
+  step 200/200  pairs>=1: 85  success: 85/128
+round 0: success 85/128  errors 0  steps 200  130s
+RESULT factory_peg_hole factory_peg_hole_v0 success 85/128 = 0.664
+final stage (success, failure): {"timeout_insert": [0, 42], "lost_peg": [0, 1], "done": [85, 0]}

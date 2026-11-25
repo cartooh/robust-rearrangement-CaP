@@ -1,3 +1,7 @@
+> **This fork adds an evaluation of hand-written programs (Code as Policies) on the tasks of the paper**, compared with the
+> public ResiP weights on identical scenes. Everything added is under [`cap/`](cap/README.md)
+> ([日本語](cap/README.ja.md)); the rest of the repository is the upstream code, unchanged.
+
 # From Imitation to Refinement
 
 

@@ -1,0 +1,23 @@
+Importing module 'gym_38' (<deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to <deps>/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+
+PyTorch version 2.3.0+cu121
+Device count 1
+<deps>/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using ~/.cache/torch_extensions/py38_cu121 as PyTorch extensions root...
+Emitting ninja build file ~/.cache/torch_extensions/py38_cu121/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Loading extension module gymtorch...
+SCENE BANK: 128 states from cap/results/improve/bank/one_leg_s9114.npz
+  step 100/700  pairs>=1: 0  success: 0/128
+  step 200/700  pairs>=1: 0  success: 0/128
+  step 300/700  pairs>=1: 0  success: 0/128
+  step 400/700  pairs>=1: 117  success: 117/128
+  step 500/700  pairs>=1: 121  success: 121/128
+  step 600/700  pairs>=1: 121  success: 121/128
+  step 700/700  pairs>=1: 123  success: 123/128
+round 0: success 123/128  errors 0  steps 700  359s
+RESULT one_leg one_leg_v2 success 123/128 = 0.961
+final stage (success, failure): {"leg_lay_grasp": [0, 1], "screw_turn": [0, 1], "screw_seat": [0, 1], "screw_wind": [0, 1], "gave_up": [0, 1], "finished": [123, 0]}
